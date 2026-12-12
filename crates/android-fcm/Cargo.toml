@@ -24,7 +24,7 @@ day-platform-android = "0.*"
 day-build = "0.*"
 
 [package.metadata.day.android]
-gradle-dependencies = ["com.google.firebase:firebase-messaging:26.0.1"]
+gradle-dependencies = ["com.google.firebase:firebase-messaging:26.0.3"]
 java = ["platform/android"]
 manifest-components = ["platform/android/components.xml"]
 permissions = ["android.permission.INTERNET", "android.permission.POST_NOTIFICATIONS"]
